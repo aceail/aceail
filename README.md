@@ -1,20 +1,7 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/night.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sunset.svg">
-  <img width="100%" src="./assets/sunset.svg" alt="Yeonjae Park · AI Agents &amp; Applied Statistics — 노트북 옆에 앉아 한강을 바라보는 고양이">
-</picture>
-</p>
+### 박연재
 
-안녕하세요, **박연재**입니다. 데이터를 분석하고 일상에서 쓸 수 있는 AI 도구를 만듭니다.
+로컬 AI 앱과 통계 기반 예측 모델을 만듭니다.
 
-## 프로젝트
-
-[<img src="./assets/tomorrow.svg" width="24" height="24" align="absmiddle" alt=""> **내일의 너**](https://github.com/aceail/ossca_2026_yjpark) &nbsp; `Python` `Next.js` `Ollama`<br>
-미래의 내가 마감을 알려줍니다. 작업 진척도에 따라 알림의 말투가 달라집니다. [알림&nbsp;로직&nbsp;↗](https://github.com/aceail/ossca_2026_yjpark/blob/main/pipeline/followup_tone.py)
-
-[<img src="./assets/golden.svg" width="24" height="24" align="absmiddle" alt=""> **Golden**](https://github.com/aceail/golden) &nbsp; `DSPy` `RAG`<br>
-피드백으로 프롬프트를 다듬고 답변 품질을 검증하는 챗봇을 설계했습니다. [설계&nbsp;문서&nbsp;↗](https://github.com/aceail/golden/blob/main/plan.md)
-
-[<img src="./assets/baseball.svg" width="24" height="24" align="absmiddle" alt=""> **KBO OPS 예측**](https://github.com/aceail/2021-Big-Contest-Champion-League) &nbsp; `2021 빅콘테스트 대상`<br>
-떨공삼 팀과 함께 KBO의 ‘좋은 타구’를 정의하고 타자의 OPS를 예측했습니다. [결과&nbsp;보고서&nbsp;↗](https://github.com/aceail/2021-Big-Contest-Champion-League/blob/main/데이터분석분야_챔피언리그_스포츠테크_떨공삼_결과보고서.pdf)
+- [내일의 너](https://github.com/aceail/ossca_2026_yjpark) — 작업 진척도에 맞춘 마감 알림
+- [Golden](https://github.com/aceail/golden) — 프롬프트 최적화와 평가 설계
+- [KBO OPS 예측](https://github.com/aceail/2021-Big-Contest-Champion-League) — 2021 빅콘테스트 대상
